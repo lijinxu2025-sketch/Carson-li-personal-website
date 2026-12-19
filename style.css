@@ -812,9 +812,12 @@ a:focus-visible .rl-plus {
   color: var(--ink-3);
 }
 .step-dot { color: var(--accent); }
-/* Animated isometric illustrations share the same glow color. */
+/* Accent colors for the animated isometric illustrations. */
+.step-iso[data-iso-fig="strategy"] { --glow: #9987e8; }
+.step-iso[data-iso-fig="architecture"] { --glow: #719be0; }
+.step-iso[data-iso-fig="systems"] { --glow: #72bba0; }
+.step-iso[data-iso-fig="delivery"] { --glow: #e5a574; }
 .step-iso {
-  --glow: #4162fe;
   position: absolute;
   inset: 0;
   z-index: 0;

@@ -1,5 +1,5 @@
 /* Approach cards: animated isometric hairline figures (iso-glow style) behind
-   each step. Active elements use the shared --glow accent.
+   each step. Active elements use the illustration's --glow accent.
    Projection kernel after iso-figure by Tolga Cohce (MIT). */
 (function () {
   const hosts = document.querySelectorAll('[data-iso-fig]');
