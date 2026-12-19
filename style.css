@@ -812,13 +812,9 @@ a:focus-visible .rl-plus {
   color: var(--ink-3);
 }
 .step-dot { color: var(--accent); }
-/* Iso-glow line figure behind each card (approach-iso.js). Hairline
-   monochrome drawing; the card's own --glow hue only on what is live. */
-.approach-track .step:nth-of-type(1) { --glow: #9cc3f0; }
-.approach-track .step:nth-of-type(2) { --glow: #aeb3f2; }
-.approach-track .step:nth-of-type(3) { --glow: #cdb6ea; }
-.approach-track .step:nth-of-type(4) { --glow: #f0c98a; }
+/* Animated isometric illustrations share the same glow color. */
 .step-iso {
+  --glow: #3f3f46;
   position: absolute;
   inset: 0;
   z-index: 0;

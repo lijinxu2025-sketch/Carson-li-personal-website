@@ -1,6 +1,6 @@
 /* Approach cards: animated isometric hairline figures (iso-glow style) behind
-   each step. Monochrome line drawing; one accent per card (--glow), only on
-   what is live. Projection kernel after iso-figure by Tolga Cohce (MIT). */
+   each step. Active elements use the shared --glow accent.
+   Projection kernel after iso-figure by Tolga Cohce (MIT). */
 (function () {
   const hosts = document.querySelectorAll('[data-iso-fig]');
   if (!hosts.length) return;
