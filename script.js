@@ -110,7 +110,7 @@ if (heroSticky) {
   if (pin) {
     const track = pin.querySelector('.approach-track');
     const useVerticalApproach = window.matchMedia(
-      '(max-width: 759px), (max-height: 640px), (prefers-reduced-motion: reduce)'
+      '(max-width: 759px), (max-height: 690px), (prefers-reduced-motion: reduce)'
     );
     // how much vertical scroll the sideways travel is spread over: higher =
     // slower horizontal movement per scroll (1 = 1:1, 2.4 ≈ 2.4× slower).

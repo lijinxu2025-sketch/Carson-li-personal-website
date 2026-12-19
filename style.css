@@ -742,10 +742,9 @@ a:focus-visible .rl-plus {
   height: 100%;
   display: flex;
   flex-direction: column;
-  /* sits lower in the column, level with the step cards' text, instead of
-     centered with a large empty band underneath */
+  /* Align the intro with the cards above the bottom blur. */
   justify-content: flex-end;
-  padding: 0 var(--flag-gap) clamp(64px, 8vh, 80px) 0;
+  padding: 0 var(--flag-gap) calc(var(--blur-h) + clamp(6px, 1.4vh, 16px)) 0;
 }
 .approach-intro .section-title { margin-top: 20px; }
 .approach-copy {
@@ -906,7 +905,7 @@ a:focus-visible .rl-plus {
   max-width: 34ch;
 }
 /* Use a vertical stack when the pinned cards have too little space. */
-@media (max-width: 759px), (max-height: 640px), (prefers-reduced-motion: reduce) {
+@media (max-width: 759px), (max-height: 690px), (prefers-reduced-motion: reduce) {
   .approach-sticky { position: static; height: auto; overflow: visible; }
   .approach-track {
     display: block;
