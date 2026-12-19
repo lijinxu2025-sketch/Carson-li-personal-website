@@ -726,16 +726,19 @@ a:focus-visible .rl-plus {
   overflow: hidden;
 }
 .approach-track {
-  display: flex;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: max-content;
+  /* Share the illustration, title and copy rows across the cards. */
+  grid-template-rows: minmax(0, 1fr) auto auto;
   height: 100%;
-  align-items: stretch;
   will-change: transform;
   /* inset the start so the intro panel begins at the shell's content edge,
      matching the Work section's left panel at any viewport width */
   padding-left: var(--shell-left);
 }
 .approach-intro {
-  flex: 0 0 auto;
+  grid-row: 1 / -1;
   /* same effective width as the Work menu column (panel + gap) so the two
      section dividers land at the identical x across all desktop widths */
   width: calc(var(--flag-panel) + var(--flag-gap));
@@ -755,57 +758,28 @@ a:focus-visible .rl-plus {
   max-width: 36ch;
 }
 .step {
+  --step-top-padding: clamp(104px, 14vh, 124px);
+  --step-side-padding: clamp(28px, 3vw, 56px);
   position: relative;
-  container-type: inline-size;
   overflow: hidden;
-  flex: 0 0 auto;
   width: min(80vw, 470px);
   height: 100%;
   border-left: 1px solid var(--line);
   /* top padding clears the fixed nav (~91px tall with the 66px logo);
      bottom padding just clears the blur strip */
-  padding: clamp(104px, 14vh, 124px) clamp(28px, 3vw, 56px) calc(var(--blur-h) + clamp(6px, 1.4vh, 16px));
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
+  padding: var(--step-top-padding) var(--step-side-padding) calc(var(--blur-h) + clamp(6px, 1.4vh, 16px));
+  display: grid;
+  grid-row: 1 / -1;
+  grid-template-rows: subgrid;
 }
-.step > * {
+.step > *,
+.step-foot > * {
   position: relative;
   z-index: 1;
 }
-/* soft glow standing in for the old per-card illustration — palette drawn from
-   the hero scene (sky blue → indigo → stone lavender → warm parchment) */
-.step::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  opacity: 0.6;
-}
-.approach-track .step:nth-of-type(1)::before {
-  background: radial-gradient(ellipse 85% 60% at 25% 105%, rgba(126, 158, 199, 0.5), transparent 72%);
-}
-.approach-track .step:nth-of-type(2)::before {
-  background: radial-gradient(ellipse 85% 60% at 30% 105%, rgba(143, 147, 179, 0.52), transparent 72%);
-}
-.approach-track .step:nth-of-type(3)::before {
-  background: radial-gradient(ellipse 85% 60% at 25% 105%, rgba(170, 158, 186, 0.46), transparent 72%);
-}
-.approach-track .step:nth-of-type(4)::before {
-  background: radial-gradient(ellipse 85% 60% at 30% 105%, rgba(214, 188, 148, 0.4), transparent 72%);
-}
-/* fixed-height foot, content bottom-aligned: sits lower in the card (closer
-   to .step-no's baseline gap) instead of leaving a big empty band beneath the
-   copy; still aligns every card's title to the same line since the box height
-   and copy length are matched card to card */
-.step-foot {
-  min-height: clamp(180px, 30vh, 240px);
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-}
+.step-foot { display: contents; }
 .step-no {
+  grid-row: 1;
   font-size: clamp(1.5rem, 2.8vw, 2.4rem);
   font-weight: 600;
   letter-spacing: -0.02em;
@@ -818,21 +792,23 @@ a:focus-visible .rl-plus {
 .step-iso[data-iso-fig="systems"] { --glow: #72bba0; }
 .step-iso[data-iso-fig="delivery"] { --glow: #e5a574; }
 .step-iso {
+  --step-art-top: clamp(130px, 19vh, 190px);
   position: absolute;
-  inset: 0;
+  grid-area: 1 / 1 / 2 / 2;
+  inset: calc(-1 * var(--step-top-padding)) calc(-1 * var(--step-side-padding)) 0;
   z-index: 0;
   pointer-events: none;
   /* keep the drawing's repaints inside this box */
   contain: strict;
-  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 60%, transparent 84%);
-  mask-image: linear-gradient(to bottom, #000 0%, #000 60%, transparent 84%);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 60vh, transparent 84vh);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 60vh, transparent 84vh);
 }
 .step-iso svg {
   position: absolute;
   left: 50%;
-  top: clamp(130px, 19vh, 190px);
+  top: var(--step-art-top);
   width: min(96%, 440px);
-  max-height: 50%;
+  max-height: min(50vh, calc(100% - var(--step-art-top) - 16px));
   transform: translateX(-50%);
   overflow: visible;
   /* own compositor layer: the pinned track can slide without repainting the
@@ -889,6 +865,8 @@ a:focus-visible .rl-plus {
 .step-iso .beam { fill: var(--glow); stroke: none; opacity: 0; transition: opacity 0.25s ease; }
 .step-iso .beam.hot { opacity: 0.16; }
 .step-title {
+  grid-row: 2;
+  align-self: start;
   /* matched to .section-title so it never reads larger than the section heading */
   font-size: clamp(1.3rem, 3.25vw, 2.65rem);
   font-weight: 600;
@@ -898,6 +876,7 @@ a:focus-visible .rl-plus {
   margin-bottom: clamp(16px, 2.4vh, 30px);
 }
 .step-copy {
+  grid-row: 3;
   font-size: clamp(1rem, 1.15vw, 1.15rem);
   line-height: 1.55;
   color: var(--ink-2);
@@ -918,6 +897,8 @@ a:focus-visible .rl-plus {
     padding: clamp(40px, 9vw, 64px) var(--gutter) clamp(18px, 5vw, 32px);
   }
   .step {
+    display: flex;
+    flex-direction: column;
     width: auto;
     height: auto;
     min-height: 0;
@@ -926,7 +907,6 @@ a:focus-visible .rl-plus {
     padding: clamp(24px, 5.5vw, 38px) var(--gutter);
     justify-content: flex-start;
   }
-  .step-foot { margin-top: clamp(14px, 4vw, 22px); min-height: 0; }
   /* the drawing becomes its own row between the number and the title, instead
      of sitting behind the text at a desktop-sized offset */
   .step-no { order: 0; }
@@ -940,7 +920,11 @@ a:focus-visible .rl-plus {
     mask-image: none;
   }
   .step-iso svg { top: 0; height: 100%; max-height: none; width: auto; max-width: 100%; }
-  .step-foot { order: 2; }
+  .step-foot {
+    display: block;
+    order: 2;
+    margin-top: clamp(14px, 4vw, 22px);
+  }
 }
 
 /* ============================================================
