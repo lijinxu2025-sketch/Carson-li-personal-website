@@ -31,6 +31,17 @@ body { background: #0a0a0a; }
   background: #050506;
 }
 .cs-hero-bg--brand-manual { object-position: center bottom; }
+.cs-hero-bg--manual {
+  object-fit: contain;
+  object-position: right center;
+}
+@media (max-width: 720px) {
+  .cs-hero-bg--manual {
+    height: 72%;
+    object-fit: cover;
+    object-position: center;
+  }
+}
 /* darkens the lower portion so the title/tags stay legible over any artwork */
 .cs-hero-scrim {
   position: absolute;
@@ -341,6 +352,7 @@ p + .cs-illu-deck { margin-top: clamp(32px, 5vw, 56px); }
   height: auto;
   object-fit: unset;
 }
+.cs-manual-artwork { display: block; }
 /* hover-reveal figure: image sits clean; on hover it zooms slightly while a
    gradient scrim fades in and the caption + link slide up */
 .cs-figure {
