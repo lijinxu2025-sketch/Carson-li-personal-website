@@ -905,9 +905,8 @@ a:focus-visible .rl-plus {
   color: var(--ink-2);
   max-width: 34ch;
 }
-/* touch / reduced-motion fallback: native horizontal swipe, no pinning */
-@media (max-width: 759px), (prefers-reduced-motion: reduce) {
-  /* Process collapses to a simple full-width vertical stack on small screens */
+/* Use a vertical stack when the pinned cards have too little space. */
+@media (max-width: 759px), (max-height: 640px), (prefers-reduced-motion: reduce) {
   .approach-sticky { position: static; height: auto; overflow: visible; }
   .approach-track {
     display: block;

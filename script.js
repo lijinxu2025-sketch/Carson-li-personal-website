@@ -103,14 +103,14 @@ if (heroSticky) {
      Approach "process" — pinned horizontal scroll.
      The section is taller than the viewport; while it's pinned
      (sticky child stuck at top), vertical scroll progress drives
-     the track sideways. On touch / reduced-motion the CSS falls
-     back to a native horizontal swipe, so JS stays idle there.
+     the track sideways. The CSS falls back to a vertical stack
+     on smaller viewports or with reduced motion enabled.
   ---------------------------------------------------------- */
   const pin = document.querySelector('[data-approach-pin]');
   if (pin) {
     const track = pin.querySelector('.approach-track');
-    const mq = window.matchMedia(
-      '(min-width: 760px) and (prefers-reduced-motion: no-preference)'
+    const useVerticalApproach = window.matchMedia(
+      '(max-width: 759px), (max-height: 640px), (prefers-reduced-motion: reduce)'
     );
     // how much vertical scroll the sideways travel is spread over: higher =
     // slower horizontal movement per scroll (1 = 1:1, 2.4 ≈ 2.4× slower).
@@ -122,13 +122,13 @@ if (heroSticky) {
     // positions are cached in measurePin, so a scroll frame only reads scrollY
     // (reading layout here would force a full reflow behind the animated cards)
     const paintPin = () => {
-      if (!mq.matches || dist <= 0 || sdt) return;
+      if (useVerticalApproach.matches || dist <= 0 || sdt) return;
       let p = (window.scrollY - pinTop) / pinMax;
       p = p < 0 ? 0 : p > 1 ? 1 : p;
       track.style.transform = 'translateX(' + (-p * dist).toFixed(1) + 'px)';
     };
     const measurePin = () => {
-      if (!mq.matches) {
+      if (useVerticalApproach.matches) {
         pin.style.height = '';
         track.style.transform = '';
         pin.classList.remove('is-sdt');
@@ -160,7 +160,7 @@ if (heroSticky) {
     if (!sdt) window.addEventListener('scroll', onPin, { passive: true });
     window.addEventListener('resize', measurePin);
     window.addEventListener('load', measurePin);   // late fonts/images above can shift the pin
-    if (mq.addEventListener) mq.addEventListener('change', measurePin);
+    if (useVerticalApproach.addEventListener) useVerticalApproach.addEventListener('change', measurePin);
   }
 
   // Active nav link based on the section in view.
