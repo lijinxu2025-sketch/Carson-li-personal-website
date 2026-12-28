@@ -1093,6 +1093,15 @@ video.indie-bg { width: 100%; height: 100%; object-fit: cover; }
   border: 1px solid var(--line);
   background: var(--raise);
 }
+.design-system-link {
+  color: inherit;
+  text-decoration: none;
+}
+.design-system-link:hover { border-color: var(--ink-3); }
+.design-system-link:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 4px;
+}
 .design-system-cover {
   flex: 1;
   display: grid;

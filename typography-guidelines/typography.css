@@ -1,0 +1,136 @@
+@font-face {
+  font-family: Inter;
+  src: url("/assets/fonts/Inter-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+.type-page {
+  width: min(calc(100% - var(--gutter) * 2), 1600px);
+  margin-inline: auto;
+  padding-block: clamp(98px, 13vw, 148px) clamp(56px, 9vw, 120px);
+}
+
+.type-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: clamp(16px, 2.5vw, 32px);
+  color: var(--ink-2);
+  font-size: 0.875rem;
+  text-decoration: none;
+}
+
+.type-back:hover,
+.type-back:focus-visible { color: var(--ink); }
+
+.type-document {
+  container-type: inline-size;
+  background: #fff;
+  color: #000;
+  overflow: hidden;
+}
+
+/* Keep the portfolio font in the navigation and the Figma font in the document. */
+.type-document * { font-family: Inter, Arial, sans-serif !important; }
+
+.type-toolbar {
+  display: flex;
+  align-items: center;
+  gap: clamp(4px, 0.43cqi, 8px);
+  padding: clamp(7px, 0.75cqi, 14px) clamp(12px, 1.29cqi, 24px);
+  background: #000;
+}
+
+.type-toolbar img {
+  width: clamp(7px, 0.75cqi, 14px);
+  height: auto;
+}
+
+.type-title {
+  padding: clamp(18px, 2.15cqi, 40px);
+  background: #f2f1f3;
+  color: #151515;
+  font-size: clamp(26px, 2.58cqi, 48px);
+  font-weight: 400;
+  line-height: 1.17;
+  letter-spacing: -0.01em;
+}
+
+.type-content {
+  --type-unit: calc(100cqi / 1860);
+  padding: calc(60 * var(--type-unit)) calc(80 * var(--type-unit));
+}
+
+.type-scale {
+  display: block;
+  font-size: clamp(11px, 0.86cqi, 16px);
+  line-height: 1.5;
+}
+
+.type-scale thead {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.type-scale tbody { display: block; }
+
+.type-scale tbody tr {
+  display: grid;
+  grid-template-columns: minmax(0, 560fr) repeat(3, minmax(0, 200fr)) repeat(3, minmax(0, 140fr));
+  align-items: center;
+  gap: calc(20 * var(--type-unit));
+  padding-block: calc(20 * var(--type-unit));
+}
+
+.type-scale th {
+  font-weight: 400;
+  text-align: left;
+}
+
+.type-specimen {
+  font-size: calc(var(--size) * var(--type-unit));
+  line-height: calc(var(--leading) * var(--type-unit));
+  letter-spacing: var(--tracking, 0);
+}
+
+.type-field-label { display: none; }
+
+@container (max-width: 840px) {
+  .type-content {
+    --type-unit: clamp(0.45px, 0.14cqi, 0.75px);
+    padding: 4px clamp(16px, 4cqi, 32px);
+  }
+
+  .type-scale tbody tr {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px 10px;
+    padding-block: 20px;
+    font-size: 12px;
+  }
+
+  .type-scale tbody tr + tr { border-top: 1px solid #e3e2e5; }
+  .type-specimen,
+  .type-scale tbody th { grid-column: 1 / -1; }
+  .type-scale td:nth-child(3) { grid-column: span 2; }
+
+  .type-specimen {
+    font-size: max(12px, calc(var(--size) * var(--type-unit)));
+    line-height: max(16px, calc(var(--leading) * var(--type-unit)));
+    overflow-wrap: anywhere;
+  }
+
+  .type-scale th,
+  .type-scale tbody td:nth-child(3),
+  .type-scale tbody td:nth-child(4),
+  .type-field-label { color: #545359; }
+
+  .type-field-label {
+    display: block;
+    margin-top: 5px;
+    font-size: 11px;
+  }
+}
