@@ -1086,6 +1086,35 @@ video.indie-bg { width: 100%; height: 100%; object-fit: cover; }
 .lib-grid .indie-card--visual { padding: clamp(22px, 2.4vw, 32px); }
 .lib-grid .indie-name { font-size: clamp(1.4rem, 2.2vw, 1.9rem); }
 .lib-grid .indie-desc { font-size: 0.98rem; margin-bottom: 16px; }
+.design-system-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.design-system-card {
+  aspect-ratio: 3 / 2;
+  gap: clamp(12px, 2vw, 28px);
+  border: 1px solid var(--line);
+  background: var(--raise);
+}
+.design-system-cover {
+  flex: 1;
+  display: grid;
+  place-items: center;
+}
+.design-system-specimen {
+  font-size: clamp(3rem, 7vw, 6rem);
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: var(--accent);
+}
+.design-system-swatches {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(4px, 1vw, 12px);
+  width: min(100%, 250px);
+}
+.design-system-swatches span { aspect-ratio: 1; border-radius: 6px; }
+.design-system-swatches span:nth-child(1) { background: var(--ink); }
+.design-system-swatches span:nth-child(2) { background: var(--accent); }
+.design-system-swatches span:nth-child(3) { background: #555971; }
+.design-system-swatches span:nth-child(4) { background: #2b2d3b; }
 /* AI Skills actions and demo labels. */
 .ai-tools .indie-link {
   display: inline-flex;
