@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Color System · JINXU LI</title>
-<meta name="description" content="99 primitive color tokens for the AI Design System, with swatches, shade numbers, and HEX values." />
+<meta name="description" content="The AI Design System color palette and its design tokens, with side-by-side Light Mode and Dark Mode values." />
 <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" />
 <link rel="stylesheet" href="/style.css" />
 <link rel="stylesheet" href="/space-grotesk.css" data-site-font="space-grotesk" />
@@ -29,6 +29,10 @@
         <img src="/typography-guidelines/toolbar-dot.svg" width="14" height="14" alt="" />
       </div>
       <h1 id="design-doc-title" class="design-doc-title">Color System</h1>
+      <nav class="color-index color-contents" aria-label="Color System contents">
+        <a href="#primitive-color">Primitive Color</a>
+        <a href="#specific-design-tokens">Specific Design Tokens</a>
+      </nav>
       <section class="color-primitives" aria-labelledby="primitive-color">
         <div class="color-heading">
           <h2 id="primitive-color">Primitive Color</h2>
@@ -584,6 +588,2347 @@
               <code class="color-hex">#0B272A</code>
             </li>
           </ul>
+        </section>
+      </section>
+      <section class="color-specific" aria-labelledby="specific-design-tokens">
+        <div class="color-heading">
+          <h2 id="specific-design-tokens">Specific Design Tokens</h2>
+          <p>145 color tokens</p>
+        </div>
+        <nav class="color-index" aria-label="Token categories">
+          <a href="#tokens-text">Text</a>
+          <a href="#tokens-icon">Icon</a>
+          <a href="#tokens-background">Background</a>
+          <a href="#tokens-border">Border</a>
+        </nav>
+        <section class="token-category" aria-labelledby="tokens-text">
+          <h3 id="tokens-text">Text</h3>
+          <table class="token-table" aria-labelledby="tokens-text">
+            <colgroup><col /><col /><col /></colgroup>
+            <thead>
+              <tr>
+                <th scope="col">Token</th>
+                <th class="token-light" scope="col">Light Mode</th>
+                <th class="token-dark" scope="col">Dark Mode</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Neutral</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Text-Primary</th>
+                <td class="token-light">
+                  <span class="token-value" title="#151515">
+                    <span class="token-swatch" style="--swatch: #151515" aria-hidden="true"></span>
+                    <span>Neutral/1100</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#FFFFFF">
+                    <span class="token-swatch" style="--swatch: #FFFFFF" aria-hidden="true"></span>
+                    <span>Neutral/50</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Text-Secondary</th>
+                <td class="token-light">
+                  <span class="token-value" title="#62646A">
+                    <span class="token-swatch" style="--swatch: #62646A" aria-hidden="true"></span>
+                    <span>Neutral/700</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#D7D8DA">
+                    <span class="token-swatch" style="--swatch: #D7D8DA" aria-hidden="true"></span>
+                    <span>Neutral/300</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Text-Tertiary</th>
+                <td class="token-light">
+                  <span class="token-value" title="#8A8D93">
+                    <span class="token-swatch" style="--swatch: #8A8D93" aria-hidden="true"></span>
+                    <span>Neutral/500</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#BDBEC2">
+                    <span class="token-swatch" style="--swatch: #BDBEC2" aria-hidden="true"></span>
+                    <span>Neutral/400</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Text-Primary-Inverted</th>
+                <td class="token-light">
+                  <span class="token-value" title="#FFFFFF">
+                    <span class="token-swatch" style="--swatch: #FFFFFF" aria-hidden="true"></span>
+                    <span>Neutral/50</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#151515">
+                    <span class="token-swatch" style="--swatch: #151515" aria-hidden="true"></span>
+                    <span>Neutral/1100</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Text-Secondary-Inverted</th>
+                <td class="token-light">
+                  <span class="token-value" title="#ECEDEE">
+                    <span class="token-swatch" style="--swatch: #ECEDEE" aria-hidden="true"></span>
+                    <span>Neutral/200</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#62646A">
+                    <span class="token-swatch" style="--swatch: #62646A" aria-hidden="true"></span>
+                    <span>Neutral/700</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Text-Disable</th>
+                <td class="token-light">
+                  <span class="token-value" title="#D7D8DA">
+                    <span class="token-swatch" style="--swatch: #D7D8DA" aria-hidden="true"></span>
+                    <span>Neutral/300</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#8A8D93">
+                    <span class="token-swatch" style="--swatch: #8A8D93" aria-hidden="true"></span>
+                    <span>Neutral/500</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Brand</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Text-Brand-Dark</th>
+                <td class="token-light">
+                  <span class="token-value" title="#0D3773">
+                    <span class="token-swatch" style="--swatch: #0D3773" aria-hidden="true"></span>
+                    <span>Brand/900</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#D8E7FA">
+                    <span class="token-swatch" style="--swatch: #D8E7FA" aria-hidden="true"></span>
+                    <span>Brand/100</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Text-Brand</th>
+                <td class="token-light">
+                  <span class="token-value" title="#4087EA">
+                    <span class="token-swatch" style="--swatch: #4087EA" aria-hidden="true"></span>
+                    <span>Brand/500</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#669FEE">
+                    <span class="token-swatch" style="--swatch: #669FEE" aria-hidden="true"></span>
+                    <span>Brand/400</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Text-Brand-Light</th>
+                <td class="token-light">
+                  <span class="token-value" title="#8CB7F2">
+                    <span class="token-swatch" style="--swatch: #8CB7F2" aria-hidden="true"></span>
+                    <span>Brand/300</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#08254C">
+                    <span class="token-swatch" style="--swatch: #08254C" aria-hidden="true"></span>
+                    <span>Brand/950</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Warning</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Text-Warning-Dark</th>
+                <td class="token-light">
+                  <span class="token-value" title="#7A5800">
+                    <span class="token-swatch" style="--swatch: #7A5800" aria-hidden="true"></span>
+                    <span>Warning/900</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#FFEEC2">
+                    <span class="token-swatch" style="--swatch: #FFEEC2" aria-hidden="true"></span>
+                    <span>Warning/100</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Text-Warning</th>
+                <td class="token-light">
+                  <span class="token-value" title="#CC9300">
+                    <span class="token-swatch" style="--swatch: #CC9300" aria-hidden="true"></span>
+                    <span>Warning/700</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#FFC01F">
+                    <span class="token-swatch" style="--swatch: #FFC01F" aria-hidden="true"></span>
+                    <span>Warning/500</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Text-Warning-Light</th>
+                <td class="token-light">
+                  <span class="token-value" title="#FFD770">
+                    <span class="token-swatch" style="--swatch: #FFD770" aria-hidden="true"></span>
+                    <span>Warning/300</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#523B00">
+                    <span class="token-swatch" style="--swatch: #523B00" aria-hidden="true"></span>
+                    <span>Warning/950</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Danger</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Text-Danger-Dark</th>
+                <td class="token-light">
+                  <span class="token-value" title="#70170B">
+                    <span class="token-swatch" style="--swatch: #70170B" aria-hidden="true"></span>
+                    <span>Danger/900</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#FACDC7">
+                    <span class="token-swatch" style="--swatch: #FACDC7" aria-hidden="true"></span>
+                    <span>Danger/100</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Text-Danger</th>
+                <td class="token-light">
+                  <span class="token-value" title="#DF2E16">
+                    <span class="token-swatch" style="--swatch: #DF2E16" aria-hidden="true"></span>
+                    <span>Danger/600</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#EB4932">
+                    <span class="token-swatch" style="--swatch: #EB4932" aria-hidden="true"></span>
+                    <span>Danger/500</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Text-Danger-Light</th>
+                <td class="token-light">
+                  <span class="token-value" title="#F28B7D">
+                    <span class="token-swatch" style="--swatch: #F28B7D" aria-hidden="true"></span>
+                    <span>Danger/300</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#4A0F07">
+                    <span class="token-swatch" style="--swatch: #4A0F07" aria-hidden="true"></span>
+                    <span>Danger/950</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Success</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Text-Success-Dark</th>
+                <td class="token-light">
+                  <span class="token-value" title="#196141">
+                    <span class="token-swatch" style="--swatch: #196141" aria-hidden="true"></span>
+                    <span>Success/900</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#CEF2E2">
+                    <span class="token-swatch" style="--swatch: #CEF2E2" aria-hidden="true"></span>
+                    <span>Success/100</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Text-Success</th>
+                <td class="token-light">
+                  <span class="token-value" title="#32C382">
+                    <span class="token-swatch" style="--swatch: #32C382" aria-hidden="true"></span>
+                    <span>Success/600</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#4DD196">
+                    <span class="token-swatch" style="--swatch: #4DD196" aria-hidden="true"></span>
+                    <span>Success/500</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Text-Success-Light</th>
+                <td class="token-light">
+                  <span class="token-value" title="#8DE2BC">
+                    <span class="token-swatch" style="--swatch: #8DE2BC" aria-hidden="true"></span>
+                    <span>Success/300</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#196141">
+                    <span class="token-swatch" style="--swatch: #196141" aria-hidden="true"></span>
+                    <span>Success/900</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Purple</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Text-Purple-Dark</th>
+                <td class="token-light">
+                  <span class="token-value" title="#473177">
+                    <span class="token-swatch" style="--swatch: #473177" aria-hidden="true"></span>
+                    <span>Purple/900</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#ECE4FC">
+                    <span class="token-swatch" style="--swatch: #ECE4FC" aria-hidden="true"></span>
+                    <span>Purple/100</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Text-Purple</th>
+                <td class="token-light">
+                  <span class="token-value" title="#8E62EF">
+                    <span class="token-swatch" style="--swatch: #8E62EF" aria-hidden="true"></span>
+                    <span>Purple/600</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#A07CF1">
+                    <span class="token-swatch" style="--swatch: #A07CF1" aria-hidden="true"></span>
+                    <span>Purple/500</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Text-Purple-Light</th>
+                <td class="token-light">
+                  <span class="token-value" title="#C6B0F7">
+                    <span class="token-swatch" style="--swatch: #C6B0F7" aria-hidden="true"></span>
+                    <span>Purple/300</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#473177">
+                    <span class="token-swatch" style="--swatch: #473177" aria-hidden="true"></span>
+                    <span>Purple/900</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Lime</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Text-Lime-Dark</th>
+                <td class="token-light">
+                  <span class="token-value" title="#617F0F">
+                    <span class="token-swatch" style="--swatch: #617F0F" aria-hidden="true"></span>
+                    <span>Lime/900</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#F5FFD9">
+                    <span class="token-swatch" style="--swatch: #F5FFD9" aria-hidden="true"></span>
+                    <span>Lime/100</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Text-Lime</th>
+                <td class="token-light">
+                  <span class="token-value" title="#C3FF1F">
+                    <span class="token-swatch" style="--swatch: #C3FF1F" aria-hidden="true"></span>
+                    <span>Lime/600</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#CDFF44">
+                    <span class="token-swatch" style="--swatch: #CDFF44" aria-hidden="true"></span>
+                    <span>Lime/500</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Text-Lime-Light</th>
+                <td class="token-light">
+                  <span class="token-value" title="#E1FF8F">
+                    <span class="token-swatch" style="--swatch: #E1FF8F" aria-hidden="true"></span>
+                    <span>Lime/300</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#617F0F">
+                    <span class="token-swatch" style="--swatch: #617F0F" aria-hidden="true"></span>
+                    <span>Lime/900</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Teal</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Text-Success-Dark</th>
+                <td class="token-light">
+                  <span class="token-value" title="#21757E">
+                    <span class="token-swatch" style="--swatch: #21757E" aria-hidden="true"></span>
+                    <span>Teal/900</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#DFFBFE">
+                    <span class="token-swatch" style="--swatch: #DFFBFE" aria-hidden="true"></span>
+                    <span>Teal/100</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Text-Success</th>
+                <td class="token-light">
+                  <span class="token-value" title="#42EAFC">
+                    <span class="token-swatch" style="--swatch: #42EAFC" aria-hidden="true"></span>
+                    <span>Teal/600</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#61EDFC">
+                    <span class="token-swatch" style="--swatch: #61EDFC" aria-hidden="true"></span>
+                    <span>Teal/500</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Text-Success-Light</th>
+                <td class="token-light">
+                  <span class="token-value" title="#A0F4FD">
+                    <span class="token-swatch" style="--swatch: #A0F4FD" aria-hidden="true"></span>
+                    <span>Teal/300</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#21757E">
+                    <span class="token-swatch" style="--swatch: #21757E" aria-hidden="true"></span>
+                    <span>Teal/900</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+        <section class="token-category" aria-labelledby="tokens-icon">
+          <h3 id="tokens-icon">Icon</h3>
+          <table class="token-table" aria-labelledby="tokens-icon">
+            <colgroup><col /><col /><col /></colgroup>
+            <thead>
+              <tr>
+                <th scope="col">Token</th>
+                <th class="token-light" scope="col">Light Mode</th>
+                <th class="token-dark" scope="col">Dark Mode</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Neutral</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Icon-Primary</th>
+                <td class="token-light">
+                  <span class="token-value" title="#151515">
+                    <span class="token-swatch" style="--swatch: #151515" aria-hidden="true"></span>
+                    <span>Neutral/1100</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#FFFFFF">
+                    <span class="token-swatch" style="--swatch: #FFFFFF" aria-hidden="true"></span>
+                    <span>Neutral/50</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Icon-Secondary</th>
+                <td class="token-light">
+                  <span class="token-value" title="#4E5055">
+                    <span class="token-swatch" style="--swatch: #4E5055" aria-hidden="true"></span>
+                    <span>Neutral/800</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#ECEDEE">
+                    <span class="token-swatch" style="--swatch: #ECEDEE" aria-hidden="true"></span>
+                    <span>Neutral/200</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Icon-Tertiary</th>
+                <td class="token-light">
+                  <span class="token-value" title="#76787F">
+                    <span class="token-swatch" style="--swatch: #76787F" aria-hidden="true"></span>
+                    <span>Neutral/600</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#BDBEC2">
+                    <span class="token-swatch" style="--swatch: #BDBEC2" aria-hidden="true"></span>
+                    <span>Neutral/400</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Icon-Primary-Inverted</th>
+                <td class="token-light">
+                  <span class="token-value" title="#FFFFFF">
+                    <span class="token-swatch" style="--swatch: #FFFFFF" aria-hidden="true"></span>
+                    <span>Neutral/50</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#151515">
+                    <span class="token-swatch" style="--swatch: #151515" aria-hidden="true"></span>
+                    <span>Neutral/1100</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Icon-Secondary-Inverted</th>
+                <td class="token-light">
+                  <span class="token-value" title="#ECEDEE">
+                    <span class="token-swatch" style="--swatch: #ECEDEE" aria-hidden="true"></span>
+                    <span>Neutral/200</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#62646A">
+                    <span class="token-swatch" style="--swatch: #62646A" aria-hidden="true"></span>
+                    <span>Neutral/700</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Icon-Disable</th>
+                <td class="token-light">
+                  <span class="token-value" title="#D7D8DA">
+                    <span class="token-swatch" style="--swatch: #D7D8DA" aria-hidden="true"></span>
+                    <span>Neutral/300</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#8A8D93">
+                    <span class="token-swatch" style="--swatch: #8A8D93" aria-hidden="true"></span>
+                    <span>Neutral/500</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Brand</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Icon-Brand-Dark</th>
+                <td class="token-light">
+                  <span class="token-value" title="#114A99">
+                    <span class="token-swatch" style="--swatch: #114A99" aria-hidden="true"></span>
+                    <span>Brand/800</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#D8E7FA">
+                    <span class="token-swatch" style="--swatch: #D8E7FA" aria-hidden="true"></span>
+                    <span>Brand/100</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Icon-Brand</th>
+                <td class="token-light">
+                  <span class="token-value" title="#4087EA">
+                    <span class="token-swatch" style="--swatch: #4087EA" aria-hidden="true"></span>
+                    <span>Brand/500</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#669FEE">
+                    <span class="token-swatch" style="--swatch: #669FEE" aria-hidden="true"></span>
+                    <span>Brand/400</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Icon-Brand-Light</th>
+                <td class="token-light">
+                  <span class="token-value" title="#B2CFF6">
+                    <span class="token-swatch" style="--swatch: #B2CFF6" aria-hidden="true"></span>
+                    <span>Brand/200</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#0D3773">
+                    <span class="token-swatch" style="--swatch: #0D3773" aria-hidden="true"></span>
+                    <span>Brand/900</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Warning</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Icon-Warning-Dark</th>
+                <td class="token-light">
+                  <span class="token-value" title="#A37600">
+                    <span class="token-swatch" style="--swatch: #A37600" aria-hidden="true"></span>
+                    <span>Warning/800</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#FFEEC2">
+                    <span class="token-swatch" style="--swatch: #FFEEC2" aria-hidden="true"></span>
+                    <span>Warning/100</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Icon-Warning</th>
+                <td class="token-light">
+                  <span class="token-value" title="#CC9300">
+                    <span class="token-swatch" style="--swatch: #CC9300" aria-hidden="true"></span>
+                    <span>Warning/700</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#FFC01F">
+                    <span class="token-swatch" style="--swatch: #FFC01F" aria-hidden="true"></span>
+                    <span>Warning/500</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Icon-Warning-Light</th>
+                <td class="token-light">
+                  <span class="token-value" title="#FFE399">
+                    <span class="token-swatch" style="--swatch: #FFE399" aria-hidden="true"></span>
+                    <span>Warning/200</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#7A5800">
+                    <span class="token-swatch" style="--swatch: #7A5800" aria-hidden="true"></span>
+                    <span>Warning/900</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Danger</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Icon-Danger-Dark</th>
+                <td class="token-light">
+                  <span class="token-value" title="#951F0E">
+                    <span class="token-swatch" style="--swatch: #951F0E" aria-hidden="true"></span>
+                    <span>Danger/800</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#FACDC7">
+                    <span class="token-swatch" style="--swatch: #FACDC7" aria-hidden="true"></span>
+                    <span>Danger/100</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Icon-Danger</th>
+                <td class="token-light">
+                  <span class="token-value" title="#DF2E16">
+                    <span class="token-swatch" style="--swatch: #DF2E16" aria-hidden="true"></span>
+                    <span>Danger/600</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#EB4932">
+                    <span class="token-swatch" style="--swatch: #EB4932" aria-hidden="true"></span>
+                    <span>Danger/500</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Icon-Danger-Light</th>
+                <td class="token-light">
+                  <span class="token-value" title="#F6ACA2">
+                    <span class="token-swatch" style="--swatch: #F6ACA2" aria-hidden="true"></span>
+                    <span>Danger/200</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#70170B">
+                    <span class="token-swatch" style="--swatch: #70170B" aria-hidden="true"></span>
+                    <span>Danger/900</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Success</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Icon-Success-Dark</th>
+                <td class="token-light">
+                  <span class="token-value" title="#218256">
+                    <span class="token-swatch" style="--swatch: #218256" aria-hidden="true"></span>
+                    <span>Success/800</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#CEF2E2">
+                    <span class="token-swatch" style="--swatch: #CEF2E2" aria-hidden="true"></span>
+                    <span>Success/100</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Icon-Success</th>
+                <td class="token-light">
+                  <span class="token-value" title="#32C382">
+                    <span class="token-swatch" style="--swatch: #32C382" aria-hidden="true"></span>
+                    <span>Success/600</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#4DD196">
+                    <span class="token-swatch" style="--swatch: #4DD196" aria-hidden="true"></span>
+                    <span>Success/500</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Icon-Success-Light</th>
+                <td class="token-light">
+                  <span class="token-value" title="#AEEACF">
+                    <span class="token-swatch" style="--swatch: #AEEACF" aria-hidden="true"></span>
+                    <span>Success/200</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#196141">
+                    <span class="token-swatch" style="--swatch: #196141" aria-hidden="true"></span>
+                    <span>Success/900</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Purple</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Icon-Purple-Dark</th>
+                <td class="token-light">
+                  <span class="token-value" title="#473177">
+                    <span class="token-swatch" style="--swatch: #473177" aria-hidden="true"></span>
+                    <span>Purple/900</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#ECE4FC">
+                    <span class="token-swatch" style="--swatch: #ECE4FC" aria-hidden="true"></span>
+                    <span>Purple/100</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Icon-Purple</th>
+                <td class="token-light">
+                  <span class="token-value" title="#8E62EF">
+                    <span class="token-swatch" style="--swatch: #8E62EF" aria-hidden="true"></span>
+                    <span>Purple/600</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#A07CF1">
+                    <span class="token-swatch" style="--swatch: #A07CF1" aria-hidden="true"></span>
+                    <span>Purple/500</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Icon-Purple-Light</th>
+                <td class="token-light">
+                  <span class="token-value" title="#D9CAF9">
+                    <span class="token-swatch" style="--swatch: #D9CAF9" aria-hidden="true"></span>
+                    <span>Purple/200</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#473177">
+                    <span class="token-swatch" style="--swatch: #473177" aria-hidden="true"></span>
+                    <span>Purple/900</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Lime</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Icon-Lime-Dark</th>
+                <td class="token-light">
+                  <span class="token-value" title="#617F0F">
+                    <span class="token-swatch" style="--swatch: #617F0F" aria-hidden="true"></span>
+                    <span>Lime/900</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#F5FFD9">
+                    <span class="token-swatch" style="--swatch: #F5FFD9" aria-hidden="true"></span>
+                    <span>Lime/100</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Icon-Lime</th>
+                <td class="token-light">
+                  <span class="token-value" title="#C3FF1F">
+                    <span class="token-swatch" style="--swatch: #C3FF1F" aria-hidden="true"></span>
+                    <span>Lime/600</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#CDFF44">
+                    <span class="token-swatch" style="--swatch: #CDFF44" aria-hidden="true"></span>
+                    <span>Lime/500</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Icon-Lime-Light</th>
+                <td class="token-light">
+                  <span class="token-value" title="#EBFFB4">
+                    <span class="token-swatch" style="--swatch: #EBFFB4" aria-hidden="true"></span>
+                    <span>Lime/200</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#617F0F">
+                    <span class="token-swatch" style="--swatch: #617F0F" aria-hidden="true"></span>
+                    <span>Lime/900</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Teal</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Icon-Teal-Dark</th>
+                <td class="token-light">
+                  <span class="token-value" title="#21757E">
+                    <span class="token-swatch" style="--swatch: #21757E" aria-hidden="true"></span>
+                    <span>Teal/900</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#DFFBFE">
+                    <span class="token-swatch" style="--swatch: #DFFBFE" aria-hidden="true"></span>
+                    <span>Teal/100</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Icon-Teal</th>
+                <td class="token-light">
+                  <span class="token-value" title="#42EAFC">
+                    <span class="token-swatch" style="--swatch: #42EAFC" aria-hidden="true"></span>
+                    <span>Teal/600</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#61EDFC">
+                    <span class="token-swatch" style="--swatch: #61EDFC" aria-hidden="true"></span>
+                    <span>Teal/500</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Icon-Teal-Light</th>
+                <td class="token-light">
+                  <span class="token-value" title="#C0F8FE">
+                    <span class="token-swatch" style="--swatch: #C0F8FE" aria-hidden="true"></span>
+                    <span>Teal/200</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#21757E">
+                    <span class="token-swatch" style="--swatch: #21757E" aria-hidden="true"></span>
+                    <span>Teal/900</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+        <section class="token-category" aria-labelledby="tokens-background">
+          <h3 id="tokens-background">Background</h3>
+          <table class="token-table" aria-labelledby="tokens-background">
+            <colgroup><col /><col /><col /></colgroup>
+            <thead>
+              <tr>
+                <th scope="col">Token</th>
+                <th class="token-light" scope="col">Light Mode</th>
+                <th class="token-dark" scope="col">Dark Mode</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Neutral</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Primary</th>
+                <td class="token-light">
+                  <span class="token-value" title="#FFFFFF">
+                    <span class="token-swatch" style="--swatch: #FFFFFF" aria-hidden="true"></span>
+                    <span>Neutral/50</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#151515">
+                    <span class="token-swatch" style="--swatch: #151515" aria-hidden="true"></span>
+                    <span>Neutral/1100</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Primary: Hover</th>
+                <td class="token-light">
+                  <span class="token-value" title="#F7F7F7">
+                    <span class="token-swatch" style="--swatch: #F7F7F7" aria-hidden="true"></span>
+                    <span>Neutral/100</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#27282A">
+                    <span class="token-swatch" style="--swatch: #27282A" aria-hidden="true"></span>
+                    <span>Neutral/950</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Secondary</th>
+                <td class="token-light">
+                  <span class="token-value" title="#F7F7F7">
+                    <span class="token-swatch" style="--swatch: #F7F7F7" aria-hidden="true"></span>
+                    <span>Neutral/100</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#1D1D1D">
+                    <span class="token-swatch" style="--swatch: #1D1D1D" aria-hidden="true"></span>
+                    <span>Neutral/1000</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Secondary: Hover</th>
+                <td class="token-light">
+                  <span class="token-value" title="#ECEDEE">
+                    <span class="token-swatch" style="--swatch: #ECEDEE" aria-hidden="true"></span>
+                    <span>Neutral/200</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#3B3C40">
+                    <span class="token-swatch" style="--swatch: #3B3C40" aria-hidden="true"></span>
+                    <span>Neutral/900</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Tertiary</th>
+                <td class="token-light">
+                  <span class="token-value" title="#ECEDEE">
+                    <span class="token-swatch" style="--swatch: #ECEDEE" aria-hidden="true"></span>
+                    <span>Neutral/200</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#4E5055">
+                    <span class="token-swatch" style="--swatch: #4E5055" aria-hidden="true"></span>
+                    <span>Neutral/800</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Primary-Inverted</th>
+                <td class="token-light">
+                  <span class="token-value" title="#151515">
+                    <span class="token-swatch" style="--swatch: #151515" aria-hidden="true"></span>
+                    <span>Neutral/1100</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#FFFFFF">
+                    <span class="token-swatch" style="--swatch: #FFFFFF" aria-hidden="true"></span>
+                    <span>Neutral/50</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Primary-Inverted: Hover</th>
+                <td class="token-light">
+                  <span class="token-value" title="#27282A">
+                    <span class="token-swatch" style="--swatch: #27282A" aria-hidden="true"></span>
+                    <span>Neutral/950</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#F7F7F7">
+                    <span class="token-swatch" style="--swatch: #F7F7F7" aria-hidden="true"></span>
+                    <span>Neutral/100</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Secondary-Inverted</th>
+                <td class="token-light">
+                  <span class="token-value" title="#3B3C40">
+                    <span class="token-swatch" style="--swatch: #3B3C40" aria-hidden="true"></span>
+                    <span>Neutral/900</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#ECEDEE">
+                    <span class="token-swatch" style="--swatch: #ECEDEE" aria-hidden="true"></span>
+                    <span>Neutral/200</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Secondary-Inverted: Hover</th>
+                <td class="token-light">
+                  <span class="token-value" title="#4E5055">
+                    <span class="token-swatch" style="--swatch: #4E5055" aria-hidden="true"></span>
+                    <span>Neutral/800</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#D7D8DA">
+                    <span class="token-swatch" style="--swatch: #D7D8DA" aria-hidden="true"></span>
+                    <span>Neutral/300</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Disable</th>
+                <td class="token-light">
+                  <span class="token-value" title="#F7F7F7">
+                    <span class="token-swatch" style="--swatch: #F7F7F7" aria-hidden="true"></span>
+                    <span>Neutral/100</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#27282A">
+                    <span class="token-swatch" style="--swatch: #27282A" aria-hidden="true"></span>
+                    <span>Neutral/950</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Brand</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Brand-Dark</th>
+                <td class="token-light">
+                  <span class="token-value" title="#0D3773">
+                    <span class="token-swatch" style="--swatch: #0D3773" aria-hidden="true"></span>
+                    <span>Brand/900</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#F2F7FD">
+                    <span class="token-swatch" style="--swatch: #F2F7FD" aria-hidden="true"></span>
+                    <span>Brand/50</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Brand-Dark: Hover</th>
+                <td class="token-light">
+                  <span class="token-value" title="#114A99">
+                    <span class="token-swatch" style="--swatch: #114A99" aria-hidden="true"></span>
+                    <span>Brand/800</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#D8E7FA">
+                    <span class="token-swatch" style="--swatch: #D8E7FA" aria-hidden="true"></span>
+                    <span>Brand/100</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Brand</th>
+                <td class="token-light">
+                  <span class="token-value" title="#1A6FE6">
+                    <span class="token-swatch" style="--swatch: #1A6FE6" aria-hidden="true"></span>
+                    <span>Brand/600</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#4087EA">
+                    <span class="token-swatch" style="--swatch: #4087EA" aria-hidden="true"></span>
+                    <span>Brand/500</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Brand: Hover</th>
+                <td class="token-light">
+                  <span class="token-value" title="#4087EA">
+                    <span class="token-swatch" style="--swatch: #4087EA" aria-hidden="true"></span>
+                    <span>Brand/500</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#669FEE">
+                    <span class="token-swatch" style="--swatch: #669FEE" aria-hidden="true"></span>
+                    <span>Brand/400</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Brand-Light</th>
+                <td class="token-light">
+                  <span class="token-value" title="#D8E7FA">
+                    <span class="token-swatch" style="--swatch: #D8E7FA" aria-hidden="true"></span>
+                    <span>Brand/100</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#041226">
+                    <span class="token-swatch" style="--swatch: #041226" aria-hidden="true"></span>
+                    <span>Brand/1000</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Brand-Light: Hover</th>
+                <td class="token-light">
+                  <span class="token-value" title="#B2CFF6">
+                    <span class="token-swatch" style="--swatch: #B2CFF6" aria-hidden="true"></span>
+                    <span>Brand/200</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#08254C">
+                    <span class="token-swatch" style="--swatch: #08254C" aria-hidden="true"></span>
+                    <span>Brand/950</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Warning</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Warning-Dark</th>
+                <td class="token-light">
+                  <span class="token-value" title="#291D00">
+                    <span class="token-swatch" style="--swatch: #291D00" aria-hidden="true"></span>
+                    <span>Warning/1000</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#FFF9EB">
+                    <span class="token-swatch" style="--swatch: #FFF9EB" aria-hidden="true"></span>
+                    <span>Warning/50</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Warning-Dark: Hover</th>
+                <td class="token-light">
+                  <span class="token-value" title="#523B00">
+                    <span class="token-swatch" style="--swatch: #523B00" aria-hidden="true"></span>
+                    <span>Warning/950</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#FFEEC2">
+                    <span class="token-swatch" style="--swatch: #FFEEC2" aria-hidden="true"></span>
+                    <span>Warning/100</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Warning</th>
+                <td class="token-light">
+                  <span class="token-value" title="#F5B100">
+                    <span class="token-swatch" style="--swatch: #F5B100" aria-hidden="true"></span>
+                    <span>Warning/600</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#FFC01F">
+                    <span class="token-swatch" style="--swatch: #FFC01F" aria-hidden="true"></span>
+                    <span>Warning/500</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Warning: Hover</th>
+                <td class="token-light">
+                  <span class="token-value" title="#FFC01F">
+                    <span class="token-swatch" style="--swatch: #FFC01F" aria-hidden="true"></span>
+                    <span>Warning/500</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#FFCC47">
+                    <span class="token-swatch" style="--swatch: #FFCC47" aria-hidden="true"></span>
+                    <span>Warning/400</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Warning-Light</th>
+                <td class="token-light">
+                  <span class="token-value" title="#FFEEC2">
+                    <span class="token-swatch" style="--swatch: #FFEEC2" aria-hidden="true"></span>
+                    <span>Warning/100</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#291D00">
+                    <span class="token-swatch" style="--swatch: #291D00" aria-hidden="true"></span>
+                    <span>Warning/1000</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Warning-Light: Hover</th>
+                <td class="token-light">
+                  <span class="token-value" title="#FFE399">
+                    <span class="token-swatch" style="--swatch: #FFE399" aria-hidden="true"></span>
+                    <span>Warning/200</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#523B00">
+                    <span class="token-swatch" style="--swatch: #523B00" aria-hidden="true"></span>
+                    <span>Warning/950</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Danger</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Danger-Dark</th>
+                <td class="token-light">
+                  <span class="token-value" title="#250804">
+                    <span class="token-swatch" style="--swatch: #250804" aria-hidden="true"></span>
+                    <span>Danger/1000</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#FDEEEC">
+                    <span class="token-swatch" style="--swatch: #FDEEEC" aria-hidden="true"></span>
+                    <span>Danger/50</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Danger-Dark: Hover</th>
+                <td class="token-light">
+                  <span class="token-value" title="#4A0F07">
+                    <span class="token-swatch" style="--swatch: #4A0F07" aria-hidden="true"></span>
+                    <span>Danger/950</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#FACDC7">
+                    <span class="token-swatch" style="--swatch: #FACDC7" aria-hidden="true"></span>
+                    <span>Danger/100</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Danger</th>
+                <td class="token-light">
+                  <span class="token-value" title="#DF2E16">
+                    <span class="token-swatch" style="--swatch: #DF2E16" aria-hidden="true"></span>
+                    <span>Danger/600</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#EB4932">
+                    <span class="token-swatch" style="--swatch: #EB4932" aria-hidden="true"></span>
+                    <span>Danger/500</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Danger: Hover</th>
+                <td class="token-light">
+                  <span class="token-value" title="#EB4932">
+                    <span class="token-swatch" style="--swatch: #EB4932" aria-hidden="true"></span>
+                    <span>Danger/500</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#EF6A58">
+                    <span class="token-swatch" style="--swatch: #EF6A58" aria-hidden="true"></span>
+                    <span>Danger/400</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Danger-Light</th>
+                <td class="token-light">
+                  <span class="token-value" title="#FACDC7">
+                    <span class="token-swatch" style="--swatch: #FACDC7" aria-hidden="true"></span>
+                    <span>Danger/100</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#250804">
+                    <span class="token-swatch" style="--swatch: #250804" aria-hidden="true"></span>
+                    <span>Danger/1000</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Danger-Light: Hover</th>
+                <td class="token-light">
+                  <span class="token-value" title="#F6ACA2">
+                    <span class="token-swatch" style="--swatch: #F6ACA2" aria-hidden="true"></span>
+                    <span>Danger/200</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#4A0F07">
+                    <span class="token-swatch" style="--swatch: #4A0F07" aria-hidden="true"></span>
+                    <span>Danger/950</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Success</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Success-Dark</th>
+                <td class="token-light">
+                  <span class="token-value" title="#082016">
+                    <span class="token-swatch" style="--swatch: #082016" aria-hidden="true"></span>
+                    <span>Success/1000</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#EFFBF5">
+                    <span class="token-swatch" style="--swatch: #EFFBF5" aria-hidden="true"></span>
+                    <span>Success/50</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Success-Dark: Hover</th>
+                <td class="token-light">
+                  <span class="token-value" title="#11412B">
+                    <span class="token-swatch" style="--swatch: #11412B" aria-hidden="true"></span>
+                    <span>Success/950</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#CEF2E2">
+                    <span class="token-swatch" style="--swatch: #CEF2E2" aria-hidden="true"></span>
+                    <span>Success/100</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Success</th>
+                <td class="token-light">
+                  <span class="token-value" title="#32C382">
+                    <span class="token-swatch" style="--swatch: #32C382" aria-hidden="true"></span>
+                    <span>Success/600</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#4DD196">
+                    <span class="token-swatch" style="--swatch: #4DD196" aria-hidden="true"></span>
+                    <span>Success/500</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Success: Hover</th>
+                <td class="token-light">
+                  <span class="token-value" title="#4DD196">
+                    <span class="token-swatch" style="--swatch: #4DD196" aria-hidden="true"></span>
+                    <span>Success/500</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#6DD9A9">
+                    <span class="token-swatch" style="--swatch: #6DD9A9" aria-hidden="true"></span>
+                    <span>Success/400</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Success-Light</th>
+                <td class="token-light">
+                  <span class="token-value" title="#CEF2E2">
+                    <span class="token-swatch" style="--swatch: #CEF2E2" aria-hidden="true"></span>
+                    <span>Success/100</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#082016">
+                    <span class="token-swatch" style="--swatch: #082016" aria-hidden="true"></span>
+                    <span>Success/1000</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Success-Light: Hover</th>
+                <td class="token-light">
+                  <span class="token-value" title="#AEEACF">
+                    <span class="token-swatch" style="--swatch: #AEEACF" aria-hidden="true"></span>
+                    <span>Success/200</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#11412B">
+                    <span class="token-swatch" style="--swatch: #11412B" aria-hidden="true"></span>
+                    <span>Success/950</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Purple</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Purple-Dark</th>
+                <td class="token-light">
+                  <span class="token-value" title="#171027">
+                    <span class="token-swatch" style="--swatch: #171027" aria-hidden="true"></span>
+                    <span>Purple/1000</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#F8F6FE">
+                    <span class="token-swatch" style="--swatch: #F8F6FE" aria-hidden="true"></span>
+                    <span>Purple/50</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Purple-Dark: Hover</th>
+                <td class="token-light">
+                  <span class="token-value" title="#2F204F">
+                    <span class="token-swatch" style="--swatch: #2F204F" aria-hidden="true"></span>
+                    <span>Purple/950</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#ECE4FC">
+                    <span class="token-swatch" style="--swatch: #ECE4FC" aria-hidden="true"></span>
+                    <span>Purple/100</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Purple</th>
+                <td class="token-light">
+                  <span class="token-value" title="#8E62EF">
+                    <span class="token-swatch" style="--swatch: #8E62EF" aria-hidden="true"></span>
+                    <span>Purple/600</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#A07CF1">
+                    <span class="token-swatch" style="--swatch: #A07CF1" aria-hidden="true"></span>
+                    <span>Purple/500</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Purple: Hover</th>
+                <td class="token-light">
+                  <span class="token-value" title="#A07CF1">
+                    <span class="token-swatch" style="--swatch: #A07CF1" aria-hidden="true"></span>
+                    <span>Purple/500</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#B396F4">
+                    <span class="token-swatch" style="--swatch: #B396F4" aria-hidden="true"></span>
+                    <span>Purple/400</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Purple-Light</th>
+                <td class="token-light">
+                  <span class="token-value" title="#ECE4FC">
+                    <span class="token-swatch" style="--swatch: #ECE4FC" aria-hidden="true"></span>
+                    <span>Purple/100</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#171027">
+                    <span class="token-swatch" style="--swatch: #171027" aria-hidden="true"></span>
+                    <span>Purple/1000</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Purple-Light: Hover</th>
+                <td class="token-light">
+                  <span class="token-value" title="#D9CAF9">
+                    <span class="token-swatch" style="--swatch: #D9CAF9" aria-hidden="true"></span>
+                    <span>Purple/200</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#2F204F">
+                    <span class="token-swatch" style="--swatch: #2F204F" aria-hidden="true"></span>
+                    <span>Purple/950</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Lime</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Lime-Dark</th>
+                <td class="token-light">
+                  <span class="token-value" title="#202A05">
+                    <span class="token-swatch" style="--swatch: #202A05" aria-hidden="true"></span>
+                    <span>Lime/1000</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#FBFFF2">
+                    <span class="token-swatch" style="--swatch: #FBFFF2" aria-hidden="true"></span>
+                    <span>Lime/50</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Lime-Dark: Hover</th>
+                <td class="token-light">
+                  <span class="token-value" title="#41550A">
+                    <span class="token-swatch" style="--swatch: #41550A" aria-hidden="true"></span>
+                    <span>Lime/950</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#F5FFD9">
+                    <span class="token-swatch" style="--swatch: #F5FFD9" aria-hidden="true"></span>
+                    <span>Lime/100</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Lime</th>
+                <td class="token-light">
+                  <span class="token-value" title="#C3FF1F">
+                    <span class="token-swatch" style="--swatch: #C3FF1F" aria-hidden="true"></span>
+                    <span>Lime/600</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#CDFF44">
+                    <span class="token-swatch" style="--swatch: #CDFF44" aria-hidden="true"></span>
+                    <span>Lime/500</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Lime: Hover</th>
+                <td class="token-light">
+                  <span class="token-value" title="#CDFF44">
+                    <span class="token-swatch" style="--swatch: #CDFF44" aria-hidden="true"></span>
+                    <span>Lime/500</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#D7FF69">
+                    <span class="token-swatch" style="--swatch: #D7FF69" aria-hidden="true"></span>
+                    <span>Lime/400</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Lime-Light</th>
+                <td class="token-light">
+                  <span class="token-value" title="#F5FFD9">
+                    <span class="token-swatch" style="--swatch: #F5FFD9" aria-hidden="true"></span>
+                    <span>Lime/100</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#202A05">
+                    <span class="token-swatch" style="--swatch: #202A05" aria-hidden="true"></span>
+                    <span>Lime/1000</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Success-Light: Hover</th>
+                <td class="token-light">
+                  <span class="token-value" title="#EBFFB4">
+                    <span class="token-swatch" style="--swatch: #EBFFB4" aria-hidden="true"></span>
+                    <span>Lime/200</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#41550A">
+                    <span class="token-swatch" style="--swatch: #41550A" aria-hidden="true"></span>
+                    <span>Lime/950</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Teal</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Teal-Dark</th>
+                <td class="token-light">
+                  <span class="token-value" title="#0B272A">
+                    <span class="token-swatch" style="--swatch: #0B272A" aria-hidden="true"></span>
+                    <span>Teal/1000</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#F4FDFE">
+                    <span class="token-swatch" style="--swatch: #F4FDFE" aria-hidden="true"></span>
+                    <span>Teal/50</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Teal-Dark: Hover</th>
+                <td class="token-light">
+                  <span class="token-value" title="#164E54">
+                    <span class="token-swatch" style="--swatch: #164E54" aria-hidden="true"></span>
+                    <span>Teal/950</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#DFFBFE">
+                    <span class="token-swatch" style="--swatch: #DFFBFE" aria-hidden="true"></span>
+                    <span>Teal/100</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Teal</th>
+                <td class="token-light">
+                  <span class="token-value" title="#42EAFC">
+                    <span class="token-swatch" style="--swatch: #42EAFC" aria-hidden="true"></span>
+                    <span>Teal/600</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#61EDFC">
+                    <span class="token-swatch" style="--swatch: #61EDFC" aria-hidden="true"></span>
+                    <span>Teal/500</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Teal: Hover</th>
+                <td class="token-light">
+                  <span class="token-value" title="#61EDFC">
+                    <span class="token-swatch" style="--swatch: #61EDFC" aria-hidden="true"></span>
+                    <span>Teal/500</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#81F1FD">
+                    <span class="token-swatch" style="--swatch: #81F1FD" aria-hidden="true"></span>
+                    <span>Teal/400</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Teal-Light</th>
+                <td class="token-light">
+                  <span class="token-value" title="#DFFBFE">
+                    <span class="token-swatch" style="--swatch: #DFFBFE" aria-hidden="true"></span>
+                    <span>Teal/100</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#0B272A">
+                    <span class="token-swatch" style="--swatch: #0B272A" aria-hidden="true"></span>
+                    <span>Teal/1000</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Bg-Teal-Light: Hover</th>
+                <td class="token-light">
+                  <span class="token-value" title="#C0F8FE">
+                    <span class="token-swatch" style="--swatch: #C0F8FE" aria-hidden="true"></span>
+                    <span>Teal/200</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#164E54">
+                    <span class="token-swatch" style="--swatch: #164E54" aria-hidden="true"></span>
+                    <span>Teal/950</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Alpha</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Dark 5%</th>
+                <td class="token-light">
+                  <span class="token-value" title="#141415 · 5%">
+                    <span class="token-swatch token-swatch--alpha" style="--swatch: rgb(20 20 21 / 5%)" aria-hidden="true"></span>
+                    <span>#141415 · 5%</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#141415 · 5%">
+                    <span class="token-swatch token-swatch--alpha" style="--swatch: rgb(20 20 21 / 5%)" aria-hidden="true"></span>
+                    <span>#141415 · 5%</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Dark 10%</th>
+                <td class="token-light">
+                  <span class="token-value" title="#141415 · 10%">
+                    <span class="token-swatch token-swatch--alpha" style="--swatch: rgb(20 20 21 / 10%)" aria-hidden="true"></span>
+                    <span>#141415 · 10%</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#141415 · 10%">
+                    <span class="token-swatch token-swatch--alpha" style="--swatch: rgb(20 20 21 / 10%)" aria-hidden="true"></span>
+                    <span>#141415 · 10%</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Dark 30%</th>
+                <td class="token-light">
+                  <span class="token-value" title="#141415 · 30%">
+                    <span class="token-swatch token-swatch--alpha" style="--swatch: rgb(20 20 21 / 30%)" aria-hidden="true"></span>
+                    <span>#141415 · 30%</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#141415 · 30%">
+                    <span class="token-swatch token-swatch--alpha" style="--swatch: rgb(20 20 21 / 30%)" aria-hidden="true"></span>
+                    <span>#141415 · 30%</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Dark 50%</th>
+                <td class="token-light">
+                  <span class="token-value" title="#141415 · 50%">
+                    <span class="token-swatch token-swatch--alpha" style="--swatch: rgb(20 20 21 / 50%)" aria-hidden="true"></span>
+                    <span>#141415 · 50%</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#141415 · 50%">
+                    <span class="token-swatch token-swatch--alpha" style="--swatch: rgb(20 20 21 / 50%)" aria-hidden="true"></span>
+                    <span>#141415 · 50%</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Dark 70%</th>
+                <td class="token-light">
+                  <span class="token-value" title="#141415 · 70%">
+                    <span class="token-swatch token-swatch--alpha" style="--swatch: rgb(20 20 21 / 70%)" aria-hidden="true"></span>
+                    <span>#141415 · 70%</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#141415 · 70%">
+                    <span class="token-swatch token-swatch--alpha" style="--swatch: rgb(20 20 21 / 70%)" aria-hidden="true"></span>
+                    <span>#141415 · 70%</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Dark 90%</th>
+                <td class="token-light">
+                  <span class="token-value" title="#141415 · 90%">
+                    <span class="token-swatch token-swatch--alpha" style="--swatch: rgb(20 20 21 / 90%)" aria-hidden="true"></span>
+                    <span>#141415 · 90%</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#141415 · 90%">
+                    <span class="token-swatch token-swatch--alpha" style="--swatch: rgb(20 20 21 / 90%)" aria-hidden="true"></span>
+                    <span>#141415 · 90%</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Light 5%</th>
+                <td class="token-light">
+                  <span class="token-value" title="#FFFFFF · 5%">
+                    <span class="token-swatch token-swatch--alpha" style="--swatch: rgb(255 255 255 / 5%)" aria-hidden="true"></span>
+                    <span>#FFFFFF · 5%</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#FFFFFF · 5%">
+                    <span class="token-swatch token-swatch--alpha" style="--swatch: rgb(255 255 255 / 5%)" aria-hidden="true"></span>
+                    <span>#FFFFFF · 5%</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Light 10%</th>
+                <td class="token-light">
+                  <span class="token-value" title="#FFFFFF · 10%">
+                    <span class="token-swatch token-swatch--alpha" style="--swatch: rgb(255 255 255 / 10%)" aria-hidden="true"></span>
+                    <span>#FFFFFF · 10%</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#FFFFFF · 10%">
+                    <span class="token-swatch token-swatch--alpha" style="--swatch: rgb(255 255 255 / 10%)" aria-hidden="true"></span>
+                    <span>#FFFFFF · 10%</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Light 30%</th>
+                <td class="token-light">
+                  <span class="token-value" title="#FFFFFF · 30%">
+                    <span class="token-swatch token-swatch--alpha" style="--swatch: rgb(255 255 255 / 30%)" aria-hidden="true"></span>
+                    <span>#FFFFFF · 30%</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#FFFFFF · 30%">
+                    <span class="token-swatch token-swatch--alpha" style="--swatch: rgb(255 255 255 / 30%)" aria-hidden="true"></span>
+                    <span>#FFFFFF · 30%</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Light 50%</th>
+                <td class="token-light">
+                  <span class="token-value" title="#FFFFFF · 50%">
+                    <span class="token-swatch token-swatch--alpha" style="--swatch: rgb(255 255 255 / 50%)" aria-hidden="true"></span>
+                    <span>#FFFFFF · 50%</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#FFFFFF · 50%">
+                    <span class="token-swatch token-swatch--alpha" style="--swatch: rgb(255 255 255 / 50%)" aria-hidden="true"></span>
+                    <span>#FFFFFF · 50%</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Light 70%</th>
+                <td class="token-light">
+                  <span class="token-value" title="#FFFFFF · 70%">
+                    <span class="token-swatch token-swatch--alpha" style="--swatch: rgb(255 255 255 / 70%)" aria-hidden="true"></span>
+                    <span>#FFFFFF · 70%</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#FFFFFF · 70%">
+                    <span class="token-swatch token-swatch--alpha" style="--swatch: rgb(255 255 255 / 70%)" aria-hidden="true"></span>
+                    <span>#FFFFFF · 70%</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Light 90%</th>
+                <td class="token-light">
+                  <span class="token-value" title="#FFFFFF · 90%">
+                    <span class="token-swatch token-swatch--alpha" style="--swatch: rgb(255 255 255 / 90%)" aria-hidden="true"></span>
+                    <span>#FFFFFF · 90%</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#FFFFFF · 90%">
+                    <span class="token-swatch token-swatch--alpha" style="--swatch: rgb(255 255 255 / 90%)" aria-hidden="true"></span>
+                    <span>#FFFFFF · 90%</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Utilities</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Overlay-Primary</th>
+                <td class="token-light">
+                  <span class="token-value" title="#141415 · 50%">
+                    <span class="token-swatch token-swatch--alpha" style="--swatch: rgb(20 20 21 / 50%)" aria-hidden="true"></span>
+                    <span>Background/Alpha/Dark 50%</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#141415 · 50%">
+                    <span class="token-swatch token-swatch--alpha" style="--swatch: rgb(20 20 21 / 50%)" aria-hidden="true"></span>
+                    <span>Background/Alpha/Dark 50%</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+        <section class="token-category" aria-labelledby="tokens-border">
+          <h3 id="tokens-border">Border</h3>
+          <table class="token-table" aria-labelledby="tokens-border">
+            <colgroup><col /><col /><col /></colgroup>
+            <thead>
+              <tr>
+                <th scope="col">Token</th>
+                <th class="token-light" scope="col">Light Mode</th>
+                <th class="token-dark" scope="col">Dark Mode</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Neutral</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Border-Primary</th>
+                <td class="token-light">
+                  <span class="token-value" title="#ECEDEE">
+                    <span class="token-swatch" style="--swatch: #ECEDEE" aria-hidden="true"></span>
+                    <span>Neutral/200</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#27282A">
+                    <span class="token-swatch" style="--swatch: #27282A" aria-hidden="true"></span>
+                    <span>Neutral/950</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Border-Secondary</th>
+                <td class="token-light">
+                  <span class="token-value" title="#D7D8DA">
+                    <span class="token-swatch" style="--swatch: #D7D8DA" aria-hidden="true"></span>
+                    <span>Neutral/300</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#3B3C40">
+                    <span class="token-swatch" style="--swatch: #3B3C40" aria-hidden="true"></span>
+                    <span>Neutral/900</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Border-Primary-Inverted</th>
+                <td class="token-light">
+                  <span class="token-value" title="#4E5055">
+                    <span class="token-swatch" style="--swatch: #4E5055" aria-hidden="true"></span>
+                    <span>Neutral/800</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#FFFFFF">
+                    <span class="token-swatch" style="--swatch: #FFFFFF" aria-hidden="true"></span>
+                    <span>Neutral/50</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Border-Secondary-Inverted</th>
+                <td class="token-light">
+                  <span class="token-value" title="#62646A">
+                    <span class="token-swatch" style="--swatch: #62646A" aria-hidden="true"></span>
+                    <span>Neutral/700</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#D7D8DA">
+                    <span class="token-swatch" style="--swatch: #D7D8DA" aria-hidden="true"></span>
+                    <span>Neutral/300</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Border-Disable</th>
+                <td class="token-light">
+                  <span class="token-value" title="#ECEDEE">
+                    <span class="token-swatch" style="--swatch: #ECEDEE" aria-hidden="true"></span>
+                    <span>Neutral/200</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#62646A">
+                    <span class="token-swatch" style="--swatch: #62646A" aria-hidden="true"></span>
+                    <span>Neutral/700</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Brand</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Border-Brand-Dark</th>
+                <td class="token-light">
+                  <span class="token-value" title="#0D3773">
+                    <span class="token-swatch" style="--swatch: #0D3773" aria-hidden="true"></span>
+                    <span>Brand/900</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#D8E7FA">
+                    <span class="token-swatch" style="--swatch: #D8E7FA" aria-hidden="true"></span>
+                    <span>Brand/100</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Border-Brand</th>
+                <td class="token-light">
+                  <span class="token-value" title="#1A6FE6">
+                    <span class="token-swatch" style="--swatch: #1A6FE6" aria-hidden="true"></span>
+                    <span>Brand/600</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#669FEE">
+                    <span class="token-swatch" style="--swatch: #669FEE" aria-hidden="true"></span>
+                    <span>Brand/400</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Border-Brand-Light</th>
+                <td class="token-light">
+                  <span class="token-value" title="#B2CFF6">
+                    <span class="token-swatch" style="--swatch: #B2CFF6" aria-hidden="true"></span>
+                    <span>Brand/200</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#08254C">
+                    <span class="token-swatch" style="--swatch: #08254C" aria-hidden="true"></span>
+                    <span>Brand/950</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Warning</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Border-Warning-Dark</th>
+                <td class="token-light">
+                  <span class="token-value" title="#7A5800">
+                    <span class="token-swatch" style="--swatch: #7A5800" aria-hidden="true"></span>
+                    <span>Warning/900</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#FFEEC2">
+                    <span class="token-swatch" style="--swatch: #FFEEC2" aria-hidden="true"></span>
+                    <span>Warning/100</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Border-Warning</th>
+                <td class="token-light">
+                  <span class="token-value" title="#F5B100">
+                    <span class="token-swatch" style="--swatch: #F5B100" aria-hidden="true"></span>
+                    <span>Warning/600</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#FFCC47">
+                    <span class="token-swatch" style="--swatch: #FFCC47" aria-hidden="true"></span>
+                    <span>Warning/400</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Border-Warning-Light</th>
+                <td class="token-light">
+                  <span class="token-value" title="#FFE399">
+                    <span class="token-swatch" style="--swatch: #FFE399" aria-hidden="true"></span>
+                    <span>Warning/200</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#7A5800">
+                    <span class="token-swatch" style="--swatch: #7A5800" aria-hidden="true"></span>
+                    <span>Warning/900</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Danger</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Border-Danger-Dark</th>
+                <td class="token-light">
+                  <span class="token-value" title="#70170B">
+                    <span class="token-swatch" style="--swatch: #70170B" aria-hidden="true"></span>
+                    <span>Danger/900</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#F6ACA2">
+                    <span class="token-swatch" style="--swatch: #F6ACA2" aria-hidden="true"></span>
+                    <span>Danger/200</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Border-Danger</th>
+                <td class="token-light">
+                  <span class="token-value" title="#DF2E16">
+                    <span class="token-swatch" style="--swatch: #DF2E16" aria-hidden="true"></span>
+                    <span>Danger/600</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#EF6A58">
+                    <span class="token-swatch" style="--swatch: #EF6A58" aria-hidden="true"></span>
+                    <span>Danger/400</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Border-Danger-Light</th>
+                <td class="token-light">
+                  <span class="token-value" title="#F6ACA2">
+                    <span class="token-swatch" style="--swatch: #F6ACA2" aria-hidden="true"></span>
+                    <span>Danger/200</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#70170B">
+                    <span class="token-swatch" style="--swatch: #70170B" aria-hidden="true"></span>
+                    <span>Danger/900</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Success</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Border-Success-Dark</th>
+                <td class="token-light">
+                  <span class="token-value" title="#11412B">
+                    <span class="token-swatch" style="--swatch: #11412B" aria-hidden="true"></span>
+                    <span>Success/950</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#AEEACF">
+                    <span class="token-swatch" style="--swatch: #AEEACF" aria-hidden="true"></span>
+                    <span>Success/200</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Border-Success</th>
+                <td class="token-light">
+                  <span class="token-value" title="#32C382">
+                    <span class="token-swatch" style="--swatch: #32C382" aria-hidden="true"></span>
+                    <span>Success/600</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#6DD9A9">
+                    <span class="token-swatch" style="--swatch: #6DD9A9" aria-hidden="true"></span>
+                    <span>Success/400</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Border-Success-Light</th>
+                <td class="token-light">
+                  <span class="token-value" title="#AEEACF">
+                    <span class="token-swatch" style="--swatch: #AEEACF" aria-hidden="true"></span>
+                    <span>Success/200</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#196141">
+                    <span class="token-swatch" style="--swatch: #196141" aria-hidden="true"></span>
+                    <span>Success/900</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Purple</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Border-Purple-Dark</th>
+                <td class="token-light">
+                  <span class="token-value" title="#2F204F">
+                    <span class="token-swatch" style="--swatch: #2F204F" aria-hidden="true"></span>
+                    <span>Purple/950</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#D9CAF9">
+                    <span class="token-swatch" style="--swatch: #D9CAF9" aria-hidden="true"></span>
+                    <span>Purple/200</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Border-Purple</th>
+                <td class="token-light">
+                  <span class="token-value" title="#8E62EF">
+                    <span class="token-swatch" style="--swatch: #8E62EF" aria-hidden="true"></span>
+                    <span>Purple/600</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#A07CF1">
+                    <span class="token-swatch" style="--swatch: #A07CF1" aria-hidden="true"></span>
+                    <span>Purple/500</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Border-Purple-Light</th>
+                <td class="token-light">
+                  <span class="token-value" title="#D9CAF9">
+                    <span class="token-swatch" style="--swatch: #D9CAF9" aria-hidden="true"></span>
+                    <span>Purple/200</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#2F204F">
+                    <span class="token-swatch" style="--swatch: #2F204F" aria-hidden="true"></span>
+                    <span>Purple/950</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Lime</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Border-Lime-Dark</th>
+                <td class="token-light">
+                  <span class="token-value" title="#41550A">
+                    <span class="token-swatch" style="--swatch: #41550A" aria-hidden="true"></span>
+                    <span>Lime/950</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#EBFFB4">
+                    <span class="token-swatch" style="--swatch: #EBFFB4" aria-hidden="true"></span>
+                    <span>Lime/200</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Border-Lime</th>
+                <td class="token-light">
+                  <span class="token-value" title="#C3FF1F">
+                    <span class="token-swatch" style="--swatch: #C3FF1F" aria-hidden="true"></span>
+                    <span>Lime/600</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#D7FF69">
+                    <span class="token-swatch" style="--swatch: #D7FF69" aria-hidden="true"></span>
+                    <span>Lime/400</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Border-Lime-Light</th>
+                <td class="token-light">
+                  <span class="token-value" title="#EBFFB4">
+                    <span class="token-swatch" style="--swatch: #EBFFB4" aria-hidden="true"></span>
+                    <span>Lime/200</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#41550A">
+                    <span class="token-swatch" style="--swatch: #41550A" aria-hidden="true"></span>
+                    <span>Lime/950</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr><th class="token-family" colspan="3" scope="rowgroup">Teal</th></tr>
+              <tr>
+                <th class="token-label" scope="row">Border-Teal-Dark</th>
+                <td class="token-light">
+                  <span class="token-value" title="#164E54">
+                    <span class="token-swatch" style="--swatch: #164E54" aria-hidden="true"></span>
+                    <span>Teal/950</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#C0F8FE">
+                    <span class="token-swatch" style="--swatch: #C0F8FE" aria-hidden="true"></span>
+                    <span>Teal/200</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Border-Teal</th>
+                <td class="token-light">
+                  <span class="token-value" title="#42EAFC">
+                    <span class="token-swatch" style="--swatch: #42EAFC" aria-hidden="true"></span>
+                    <span>Teal/600</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#61EDFC">
+                    <span class="token-swatch" style="--swatch: #61EDFC" aria-hidden="true"></span>
+                    <span>Teal/500</span>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <th class="token-label" scope="row">Border-Teal-Light</th>
+                <td class="token-light">
+                  <span class="token-value" title="#C0F8FE">
+                    <span class="token-swatch" style="--swatch: #C0F8FE" aria-hidden="true"></span>
+                    <span>Teal/200</span>
+                  </span>
+                </td>
+                <td class="token-dark">
+                  <span class="token-value" title="#164E54">
+                    <span class="token-swatch" style="--swatch: #164E54" aria-hidden="true"></span>
+                    <span>Teal/950</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
         </section>
       </section>
     </section>
