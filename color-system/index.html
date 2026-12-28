@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Color System · JINXU LI</title>
+<meta name="description" content="99 primitive color tokens for the AI Design System, with swatches, shade numbers, and HEX values." />
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" />
+<link rel="stylesheet" href="/style.css" />
+<link rel="stylesheet" href="/space-grotesk.css" data-site-font="space-grotesk" />
+<link rel="stylesheet" href="/design-document.css" />
+<link rel="stylesheet" href="/color-system/color-system.css" />
+</head>
+<body>
+  <header class="site-nav show" data-nav>
+    <a class="nav-mark" href="/"><img src="/assets/jinxu-li-logo-transparent.svg" alt="JINXU LI" /></a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="/#work">Featured</a><a href="/#approach">Approach</a><a href="/#ai-tools">AI Skills</a><a href="/#archive">Brand Work</a><a href="/#contact">Contact</a><a class="nav-about" href="/#top">About Me</a>
+    </nav>
+    <button class="nav-burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </header>
+
+  <main class="design-doc-page">
+    <a class="design-doc-back" href="/#design-systems"><span aria-hidden="true">&larr;</span> Design Systems</a>
+    <section class="design-doc-document" aria-labelledby="design-doc-title">
+      <div class="design-doc-toolbar" aria-hidden="true">
+        <img src="/typography-guidelines/toolbar-dot.svg" width="14" height="14" alt="" />
+        <img src="/typography-guidelines/toolbar-dot.svg" width="14" height="14" alt="" />
+        <img src="/typography-guidelines/toolbar-dot.svg" width="14" height="14" alt="" />
+      </div>
+      <h1 id="design-doc-title" class="design-doc-title">Color System</h1>
+      <section class="color-primitives" aria-labelledby="primitive-color">
+        <div class="color-heading">
+          <h2 id="primitive-color">Primitive Color</h2>
+          <p>99 color tokens</p>
+        </div>
+        <nav class="color-index" aria-label="Color groups">
+          <a href="#palette-base">Base</a>
+          <a href="#palette-neutral">Neutral</a>
+          <a href="#palette-brand">Brand</a>
+          <a href="#palette-warning">Warning</a>
+          <a href="#palette-success">Success</a>
+          <a href="#palette-danger">Danger</a>
+          <a href="#palette-purple">Purple</a>
+          <a href="#palette-lime">Lime</a>
+          <a href="#palette-teal">Teal</a>
+        </nav>
+        <section class="color-palette" aria-labelledby="palette-base">
+          <h3 id="palette-base">Base</h3>
+          <ul class="color-scale" role="list">
+            <li class="color-token" style="--swatch: #FFFFFF">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">White</span>
+              <code class="color-hex">#FFFFFF</code>
+            </li>
+            <li class="color-token" style="--swatch: #000000">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">Black</span>
+              <code class="color-hex">#000000</code>
+            </li>
+          </ul>
+        </section>
+        <section class="color-palette" aria-labelledby="palette-neutral">
+          <h3 id="palette-neutral">Neutral</h3>
+          <ul class="color-scale" role="list">
+            <li class="color-token" style="--swatch: #FFFFFF">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">50</span>
+              <code class="color-hex">#FFFFFF</code>
+            </li>
+            <li class="color-token" style="--swatch: #F7F7F7">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">100</span>
+              <code class="color-hex">#F7F7F7</code>
+            </li>
+            <li class="color-token" style="--swatch: #ECEDEE">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">200</span>
+              <code class="color-hex">#ECEDEE</code>
+            </li>
+            <li class="color-token" style="--swatch: #D7D8DA">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">300</span>
+              <code class="color-hex">#D7D8DA</code>
+            </li>
+            <li class="color-token" style="--swatch: #BDBEC2">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">400</span>
+              <code class="color-hex">#BDBEC2</code>
+            </li>
+            <li class="color-token" style="--swatch: #8A8D93">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">500</span>
+              <code class="color-hex">#8A8D93</code>
+            </li>
+            <li class="color-token" style="--swatch: #76787F">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">600</span>
+              <code class="color-hex">#76787F</code>
+            </li>
+            <li class="color-token" style="--swatch: #62646A">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">700</span>
+              <code class="color-hex">#62646A</code>
+            </li>
+            <li class="color-token" style="--swatch: #4E5055">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">800</span>
+              <code class="color-hex">#4E5055</code>
+            </li>
+            <li class="color-token" style="--swatch: #3B3C40">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">900</span>
+              <code class="color-hex">#3B3C40</code>
+            </li>
+            <li class="color-token" style="--swatch: #27282A">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">950</span>
+              <code class="color-hex">#27282A</code>
+            </li>
+            <li class="color-token" style="--swatch: #1D1D1D">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">1000</span>
+              <code class="color-hex">#1D1D1D</code>
+            </li>
+            <li class="color-token" style="--swatch: #151515">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">1100</span>
+              <code class="color-hex">#151515</code>
+            </li>
+          </ul>
+        </section>
+        <section class="color-palette" aria-labelledby="palette-brand">
+          <h3 id="palette-brand">Brand</h3>
+          <ul class="color-scale" role="list">
+            <li class="color-token" style="--swatch: #F2F7FD">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">50</span>
+              <code class="color-hex">#F2F7FD</code>
+            </li>
+            <li class="color-token" style="--swatch: #D8E7FA">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">100</span>
+              <code class="color-hex">#D8E7FA</code>
+            </li>
+            <li class="color-token" style="--swatch: #B2CFF6">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">200</span>
+              <code class="color-hex">#B2CFF6</code>
+            </li>
+            <li class="color-token" style="--swatch: #8CB7F2">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">300</span>
+              <code class="color-hex">#8CB7F2</code>
+            </li>
+            <li class="color-token" style="--swatch: #669FEE">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">400</span>
+              <code class="color-hex">#669FEE</code>
+            </li>
+            <li class="color-token" style="--swatch: #4087EA">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">500</span>
+              <code class="color-hex">#4087EA</code>
+            </li>
+            <li class="color-token" style="--swatch: #1A6FE6">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">600</span>
+              <code class="color-hex">#1A6FE6</code>
+            </li>
+            <li class="color-token" style="--swatch: #155CBF">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">700</span>
+              <code class="color-hex">#155CBF</code>
+            </li>
+            <li class="color-token" style="--swatch: #114A99">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">800</span>
+              <code class="color-hex">#114A99</code>
+            </li>
+            <li class="color-token" style="--swatch: #0D3773">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">900</span>
+              <code class="color-hex">#0D3773</code>
+            </li>
+            <li class="color-token" style="--swatch: #08254C">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">950</span>
+              <code class="color-hex">#08254C</code>
+            </li>
+            <li class="color-token" style="--swatch: #041226">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">1000</span>
+              <code class="color-hex">#041226</code>
+            </li>
+          </ul>
+        </section>
+        <section class="color-palette" aria-labelledby="palette-warning">
+          <h3 id="palette-warning">Warning</h3>
+          <ul class="color-scale" role="list">
+            <li class="color-token" style="--swatch: #FFF9EB">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">50</span>
+              <code class="color-hex">#FFF9EB</code>
+            </li>
+            <li class="color-token" style="--swatch: #FFEEC2">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">100</span>
+              <code class="color-hex">#FFEEC2</code>
+            </li>
+            <li class="color-token" style="--swatch: #FFE399">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">200</span>
+              <code class="color-hex">#FFE399</code>
+            </li>
+            <li class="color-token" style="--swatch: #FFD770">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">300</span>
+              <code class="color-hex">#FFD770</code>
+            </li>
+            <li class="color-token" style="--swatch: #FFCC47">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">400</span>
+              <code class="color-hex">#FFCC47</code>
+            </li>
+            <li class="color-token" style="--swatch: #FFC01F">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">500</span>
+              <code class="color-hex">#FFC01F</code>
+            </li>
+            <li class="color-token" style="--swatch: #F5B100">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">600</span>
+              <code class="color-hex">#F5B100</code>
+            </li>
+            <li class="color-token" style="--swatch: #CC9300">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">700</span>
+              <code class="color-hex">#CC9300</code>
+            </li>
+            <li class="color-token" style="--swatch: #A37600">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">800</span>
+              <code class="color-hex">#A37600</code>
+            </li>
+            <li class="color-token" style="--swatch: #7A5800">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">900</span>
+              <code class="color-hex">#7A5800</code>
+            </li>
+            <li class="color-token" style="--swatch: #523B00">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">950</span>
+              <code class="color-hex">#523B00</code>
+            </li>
+            <li class="color-token" style="--swatch: #291D00">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">1000</span>
+              <code class="color-hex">#291D00</code>
+            </li>
+          </ul>
+        </section>
+        <section class="color-palette" aria-labelledby="palette-success">
+          <h3 id="palette-success">Success</h3>
+          <ul class="color-scale" role="list">
+            <li class="color-token" style="--swatch: #EFFBF5">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">50</span>
+              <code class="color-hex">#EFFBF5</code>
+            </li>
+            <li class="color-token" style="--swatch: #CEF2E2">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">100</span>
+              <code class="color-hex">#CEF2E2</code>
+            </li>
+            <li class="color-token" style="--swatch: #AEEACF">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">200</span>
+              <code class="color-hex">#AEEACF</code>
+            </li>
+            <li class="color-token" style="--swatch: #8DE2BC">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">300</span>
+              <code class="color-hex">#8DE2BC</code>
+            </li>
+            <li class="color-token" style="--swatch: #6DD9A9">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">400</span>
+              <code class="color-hex">#6DD9A9</code>
+            </li>
+            <li class="color-token" style="--swatch: #4DD196">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">500</span>
+              <code class="color-hex">#4DD196</code>
+            </li>
+            <li class="color-token" style="--swatch: #32C382">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">600</span>
+              <code class="color-hex">#32C382</code>
+            </li>
+            <li class="color-token" style="--swatch: #2AA26C">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">700</span>
+              <code class="color-hex">#2AA26C</code>
+            </li>
+            <li class="color-token" style="--swatch: #218256">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">800</span>
+              <code class="color-hex">#218256</code>
+            </li>
+            <li class="color-token" style="--swatch: #196141">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">900</span>
+              <code class="color-hex">#196141</code>
+            </li>
+            <li class="color-token" style="--swatch: #11412B">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">950</span>
+              <code class="color-hex">#11412B</code>
+            </li>
+            <li class="color-token" style="--swatch: #082016">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">1000</span>
+              <code class="color-hex">#082016</code>
+            </li>
+          </ul>
+        </section>
+        <section class="color-palette" aria-labelledby="palette-danger">
+          <h3 id="palette-danger">Danger</h3>
+          <ul class="color-scale" role="list">
+            <li class="color-token" style="--swatch: #FDEEEC">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">50</span>
+              <code class="color-hex">#FDEEEC</code>
+            </li>
+            <li class="color-token" style="--swatch: #FACDC7">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">100</span>
+              <code class="color-hex">#FACDC7</code>
+            </li>
+            <li class="color-token" style="--swatch: #F6ACA2">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">200</span>
+              <code class="color-hex">#F6ACA2</code>
+            </li>
+            <li class="color-token" style="--swatch: #F28B7D">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">300</span>
+              <code class="color-hex">#F28B7D</code>
+            </li>
+            <li class="color-token" style="--swatch: #EF6A58">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">400</span>
+              <code class="color-hex">#EF6A58</code>
+            </li>
+            <li class="color-token" style="--swatch: #EB4932">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">500</span>
+              <code class="color-hex">#EB4932</code>
+            </li>
+            <li class="color-token" style="--swatch: #DF2E16">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">600</span>
+              <code class="color-hex">#DF2E16</code>
+            </li>
+            <li class="color-token" style="--swatch: #BA2712">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">700</span>
+              <code class="color-hex">#BA2712</code>
+            </li>
+            <li class="color-token" style="--swatch: #951F0E">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">800</span>
+              <code class="color-hex">#951F0E</code>
+            </li>
+            <li class="color-token" style="--swatch: #70170B">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">900</span>
+              <code class="color-hex">#70170B</code>
+            </li>
+            <li class="color-token" style="--swatch: #4A0F07">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">950</span>
+              <code class="color-hex">#4A0F07</code>
+            </li>
+            <li class="color-token" style="--swatch: #250804">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">1000</span>
+              <code class="color-hex">#250804</code>
+            </li>
+          </ul>
+        </section>
+        <section class="color-palette" aria-labelledby="palette-purple">
+          <h3 id="palette-purple">Purple</h3>
+          <ul class="color-scale" role="list">
+            <li class="color-token" style="--swatch: #F8F6FE">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">50</span>
+              <code class="color-hex">#F8F6FE</code>
+            </li>
+            <li class="color-token" style="--swatch: #ECE4FC">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">100</span>
+              <code class="color-hex">#ECE4FC</code>
+            </li>
+            <li class="color-token" style="--swatch: #D9CAF9">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">200</span>
+              <code class="color-hex">#D9CAF9</code>
+            </li>
+            <li class="color-token" style="--swatch: #C6B0F7">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">300</span>
+              <code class="color-hex">#C6B0F7</code>
+            </li>
+            <li class="color-token" style="--swatch: #B396F4">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">400</span>
+              <code class="color-hex">#B396F4</code>
+            </li>
+            <li class="color-token" style="--swatch: #A07CF1">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">500</span>
+              <code class="color-hex">#A07CF1</code>
+            </li>
+            <li class="color-token" style="--swatch: #8E62EF">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">600</span>
+              <code class="color-hex">#8E62EF</code>
+            </li>
+            <li class="color-token" style="--swatch: #7651C7">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">700</span>
+              <code class="color-hex">#7651C7</code>
+            </li>
+            <li class="color-token" style="--swatch: #5E419F">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">800</span>
+              <code class="color-hex">#5E419F</code>
+            </li>
+            <li class="color-token" style="--swatch: #473177">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">900</span>
+              <code class="color-hex">#473177</code>
+            </li>
+            <li class="color-token" style="--swatch: #2F204F">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">950</span>
+              <code class="color-hex">#2F204F</code>
+            </li>
+            <li class="color-token" style="--swatch: #171027">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">1000</span>
+              <code class="color-hex">#171027</code>
+            </li>
+          </ul>
+        </section>
+        <section class="color-palette" aria-labelledby="palette-lime">
+          <h3 id="palette-lime">Lime</h3>
+          <ul class="color-scale" role="list">
+            <li class="color-token" style="--swatch: #FBFFF2">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">50</span>
+              <code class="color-hex">#FBFFF2</code>
+            </li>
+            <li class="color-token" style="--swatch: #F5FFD9">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">100</span>
+              <code class="color-hex">#F5FFD9</code>
+            </li>
+            <li class="color-token" style="--swatch: #EBFFB4">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">200</span>
+              <code class="color-hex">#EBFFB4</code>
+            </li>
+            <li class="color-token" style="--swatch: #E1FF8F">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">300</span>
+              <code class="color-hex">#E1FF8F</code>
+            </li>
+            <li class="color-token" style="--swatch: #D7FF69">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">400</span>
+              <code class="color-hex">#D7FF69</code>
+            </li>
+            <li class="color-token" style="--swatch: #CDFF44">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">500</span>
+              <code class="color-hex">#CDFF44</code>
+            </li>
+            <li class="color-token" style="--swatch: #C3FF1F">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">600</span>
+              <code class="color-hex">#C3FF1F</code>
+            </li>
+            <li class="color-token" style="--swatch: #A2D419">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">700</span>
+              <code class="color-hex">#A2D419</code>
+            </li>
+            <li class="color-token" style="--swatch: #82AA14">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">800</span>
+              <code class="color-hex">#82AA14</code>
+            </li>
+            <li class="color-token" style="--swatch: #617F0F">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">900</span>
+              <code class="color-hex">#617F0F</code>
+            </li>
+            <li class="color-token" style="--swatch: #41550A">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">950</span>
+              <code class="color-hex">#41550A</code>
+            </li>
+            <li class="color-token" style="--swatch: #202A05">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">1000</span>
+              <code class="color-hex">#202A05</code>
+            </li>
+          </ul>
+        </section>
+        <section class="color-palette" aria-labelledby="palette-teal">
+          <h3 id="palette-teal">Teal</h3>
+          <ul class="color-scale" role="list">
+            <li class="color-token" style="--swatch: #F4FDFE">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">50</span>
+              <code class="color-hex">#F4FDFE</code>
+            </li>
+            <li class="color-token" style="--swatch: #DFFBFE">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">100</span>
+              <code class="color-hex">#DFFBFE</code>
+            </li>
+            <li class="color-token" style="--swatch: #C0F8FE">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">200</span>
+              <code class="color-hex">#C0F8FE</code>
+            </li>
+            <li class="color-token" style="--swatch: #A0F4FD">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">300</span>
+              <code class="color-hex">#A0F4FD</code>
+            </li>
+            <li class="color-token" style="--swatch: #81F1FD">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">400</span>
+              <code class="color-hex">#81F1FD</code>
+            </li>
+            <li class="color-token" style="--swatch: #61EDFC">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">500</span>
+              <code class="color-hex">#61EDFC</code>
+            </li>
+            <li class="color-token" style="--swatch: #42EAFC">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">600</span>
+              <code class="color-hex">#42EAFC</code>
+            </li>
+            <li class="color-token" style="--swatch: #37C3D2">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">700</span>
+              <code class="color-hex">#37C3D2</code>
+            </li>
+            <li class="color-token" style="--swatch: #2C9CA8">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">800</span>
+              <code class="color-hex">#2C9CA8</code>
+            </li>
+            <li class="color-token" style="--swatch: #21757E">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">900</span>
+              <code class="color-hex">#21757E</code>
+            </li>
+            <li class="color-token" style="--swatch: #164E54">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">950</span>
+              <code class="color-hex">#164E54</code>
+            </li>
+            <li class="color-token" style="--swatch: #0B272A">
+              <span class="color-swatch" aria-hidden="true"></span>
+              <span class="color-grade">1000</span>
+              <code class="color-hex">#0B272A</code>
+            </li>
+          </ul>
+        </section>
+      </section>
+    </section>
+  </main>
+  <script src="/roll-buttons.js"></script>
+</body>
+</html>

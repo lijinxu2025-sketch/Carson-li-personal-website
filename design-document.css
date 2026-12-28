@@ -1,0 +1,58 @@
+@font-face {
+  font-family: Inter;
+  src: url("/assets/fonts/Inter-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+.design-doc-page {
+  width: min(calc(100% - var(--gutter) * 2), 1600px);
+  margin-inline: auto;
+  padding-block: clamp(98px, 13vw, 148px) clamp(56px, 9vw, 120px);
+}
+
+.design-doc-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: clamp(16px, 2.5vw, 32px);
+  color: var(--ink-2);
+  font-size: 0.875rem;
+  text-decoration: none;
+}
+
+.design-doc-back:hover,
+.design-doc-back:focus-visible { color: var(--ink); }
+
+.design-doc-document {
+  container-type: inline-size;
+  background: #fff;
+  color: #000;
+  overflow: hidden;
+}
+
+/* Keep the portfolio font in the navigation and the Figma font in the document. */
+.design-doc-document * { font-family: Inter, Arial, sans-serif !important; }
+
+.design-doc-toolbar {
+  display: flex;
+  align-items: center;
+  gap: clamp(4px, 0.43cqi, 8px);
+  padding: clamp(7px, 0.75cqi, 14px) clamp(12px, 1.29cqi, 24px);
+  background: #000;
+}
+
+.design-doc-toolbar img {
+  width: clamp(7px, 0.75cqi, 14px);
+  height: auto;
+}
+
+.design-doc-title {
+  padding: clamp(18px, 2.15cqi, 40px);
+  background: #f2f1f3;
+  color: #151515;
+  font-size: clamp(26px, 2.58cqi, 48px);
+  font-weight: 400;
+  line-height: 1.17;
+  letter-spacing: -0.01em;
+}
